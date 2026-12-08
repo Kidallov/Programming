@@ -1,0 +1,5 @@
+NOTIFICATIONS_QUEUE = "notifications.order_created"
+NOTIFICATIONS_DEAD_LETTER_QUEUE = "notifications.order_created.dlq"
+DEAD_LETTER_EXCHANGE = "dlx_exchange"
+ORDER_EXCHANGE = "order"
+ROUTING_KEY = "order.created"
